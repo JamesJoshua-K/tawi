@@ -1,1 +1,3 @@
 date,role,town,language,found_answer_without_help,seconds,own_words,not_clear,change_we_made
+2026-12-15,villa resident,Abu Dhabi,not recorded,no,not recorded,"I know our tank is in gallons, not litres, so I had to stop and look up the conversion.","the tank size: the form asks for days of water, the tester knew only gallons",added a tank size field in litres or UK gallons
+2026-12-15,university student,Abu Dhabi,not recorded,no,not recorded,I did not get why it gave two numbers instead of one until you explained the dry air.,the range of two machine numbers looked like an error,added a one-line note under the result that explains the range
