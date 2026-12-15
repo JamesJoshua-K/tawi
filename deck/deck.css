@@ -1,0 +1,15 @@
+section { background: #1d130c; color: #fdfcfa; font-family: 'Rubik', Arial, sans-serif; }
+h1, h2, p { margin: 0; }
+.bg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; object-fit: cover; }
+.shade { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+.text { position: absolute; left: 110px; width: 1740px; }
+h1, h2 { font-weight: 700; letter-spacing: -0.025em; line-height: 1.02; }
+h1 { font-size: 168px; }
+h2 { font-size: 150px; }
+.sub { font-size: 44px; line-height: 1.3; font-weight: 400; margin-top: 34px; }
+.source { position: absolute; left: 110px; bottom: 48px; width: 1700px; font-size: 24px; line-height: 1.35; font-weight: 400; }
+.phone { position: absolute; border-radius: 62px; background: #14181d; padding: 16px; width: 494px; height: 980px; box-sizing: border-box; }
+.phone img { width: 462px; height: 948px; border-radius: 48px; display: block; }
+.day { position: absolute; top: 250px; width: 480px; height: 830px; object-fit: cover; }
+.label { position: absolute; top: 276px; width: 440px; font-size: 64px; font-weight: 700; line-height: 1.1; }
+.litres { position: absolute; top: 350px; width: 440px; font-size: 34px; font-weight: 500; line-height: 1.1; }

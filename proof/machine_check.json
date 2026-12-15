@@ -1,0 +1,55 @@
+{
+ "unit": "share of the litres at 30 C and 80% humidity",
+ "each_table_predicted_by_the_other_4": {
+  "genaq_2023_s50": {
+   "cells": 61,
+   "mean_error": -0.081,
+   "mean_abs_error": 0.095,
+   "mean_error_dry_air": -0.079
+  },
+  "genaq_2023_s200": {
+   "cells": 61,
+   "mean_error": -0.086,
+   "mean_abs_error": 0.086,
+   "mean_error_dry_air": -0.069
+  },
+  "genaq_2023_n500": {
+   "cells": 61,
+   "mean_error": 0.044,
+   "mean_abs_error": 0.045,
+   "mean_error_dry_air": 0.012
+  },
+  "genaq_2023_n4500": {
+   "cells": 61,
+   "mean_error": 0.067,
+   "mean_abs_error": 0.067,
+   "mean_error_dry_air": 0.073
+  },
+  "genaq_2023_c5000": {
+   "cells": 61,
+   "mean_error": 0.056,
+   "mean_abs_error": 0.056,
+   "mean_error_dry_air": 0.064
+  }
+ },
+ "genaq_2021_n500_older_table": {
+  "cells": 70,
+  "mean_error": -0.089,
+  "mean_abs_error": 0.174,
+  "mean_error_dry_air": -0.082
+ },
+ "watergen_at_26.7C_60pct": {
+  "our_table": {
+   "low": 0.563,
+   "mean": 0.611,
+   "high": 0.689
+  },
+  "GEN-M Pro (550 of 1000)": 0.55,
+  "GEN-L (3600 of 6000)": 0.6
+ },
+ "electricity_dubai_2017": {
+  "measured_kwh_per_litre": 0.589,
+  "our_table": 0.369,
+  "measured_divided_by_ours": 1.6
+ }
+}

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tawi pitch deck</title>
+<style>
+@font-face { font-family: Rubik; font-weight: 400 800; src: url("../site/fonts/rubik-arabic.woff2") format("woff2"); unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: Rubik; font-weight: 400 800; src: url("../site/fonts/rubik-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F; }
+@page { size: 1920px 1080px; margin: 0; }
+* { box-sizing: border-box; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+body { margin: 0; }
+section { position: relative; width: 1920px; height: 1080px; overflow: hidden; break-after: page; }
+section:last-of-type { break-after: auto; }
+section { background: #1d130c; color: #fdfcfa; font-family: 'Rubik', Arial, sans-serif; }
+h1, h2, p { margin: 0; }
+.bg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; object-fit: cover; }
+.shade { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+.text { position: absolute; left: 110px; width: 1740px; }
+h1, h2 { font-weight: 700; letter-spacing: -0.025em; line-height: 1.02; }
+h1 { font-size: 168px; }
+h2 { font-size: 150px; }
+.sub { font-size: 44px; line-height: 1.3; font-weight: 400; margin-top: 34px; }
+.source { position: absolute; left: 110px; bottom: 48px; width: 1700px; font-size: 24px; line-height: 1.35; font-weight: 400; }
+.phone { position: absolute; border-radius: 62px; background: #14181d; padding: 16px; width: 494px; height: 980px; box-sizing: border-box; }
+.phone img { width: 462px; height: 948px; border-radius: 48px; display: block; }
+.day { position: absolute; top: 250px; width: 480px; height: 830px; object-fit: cover; }
+.label { position: absolute; top: 276px; width: 440px; font-size: 64px; font-weight: 700; line-height: 1.1; }
+.litres { position: absolute; top: 350px; width: 440px; font-size: 34px; font-weight: 500; line-height: 1.1; }
+</style>
+</head>
+<body>
+<section id="cover">
+<img class="bg" src="img/cover.jpg" alt="Nine water-from-air machines around one water tank at a small camp in the dunes. 3D illustration.">
+<div class="shade" style="background:linear-gradient(to bottom, rgba(20,30,44,0.62), rgba(34,18,6,0.50) 44%, rgba(34,18,6,0) 62%, rgba(34,18,6,0) 84%, rgba(34,18,6,0.7))"></div>
+<div class="text" style="top:76px"><h1 style="font-size:116px">The brochure says 1 machine.<br>Liwa needs 6 to 9.</h1>
+<p class="sub">Tawi <span lang="ar">طوي</span> tells a camp, a farm or a clinic how many water-from-air machines it needs.</p></div>
+<p class="source">Tatweer Hackathon, Track 1: Environment. Example: 50 people, 7-day tank, no other drinking water for 60 days. 3D illustration.</p>
+</section>
+
+<section id="outage">
+<img class="bg" src="img/haze.jpg" alt="Dunes in Liwa below a hazy sun">
+<div class="shade" style="background:rgba(40,24,12,0.30)"></div>
+<div class="text" style="top:120px"><h1>Ghayathi, July 2011:<br>2 days with no water</h1>
+<p class="sub" style="width:1700px">The next one can be longer. In 2008 and 2009, a red tide closed or slowed some Gulf desalination plants for almost two months.</p></div>
+<p class="source">In most of the town. Sources: The National (17 July 2011), Harte Research Institute. Photo: the desert of Liwa, ShiluGeo1PU, CC BY-SA 4.0.</p>
+</section>
+
+<section id="fifteen">
+<img class="bg" src="img/crowd.jpg" alt="50 figures next to one machine. 15 figures are blue and have water. 35 figures are brown and have none. 3D illustration.">
+<div class="shade" style="background:linear-gradient(to bottom, rgba(34,18,6,0.78), rgba(34,18,6,0.55) 40%, rgba(34,18,6,0) 60%, rgba(34,18,6,0) 84%, rgba(34,18,6,0.75))"></div>
+<div class="text" style="top:76px"><h2>A machine for 50 people<br>serves about 15 in Liwa</h2>
+<p class="sub" style="width:1700px">That is the average. In the driest weeks it makes much less, so Liwa needs 6 to 9.</p></div>
+<p class="source" style="bottom:40px">The brochure number is for air at 30 °C and 80% humidity. Our calculation: average of 2010 to 2025, 3 litres per person per day.</p>
+</section>
+
+<section id="days">
+<div class="text" style="top:64px"><h2 style="font-size:112px">1 machine. Dry on day 10.</h2></div>
+<img class="day" style="left:0" src="img/day1.jpg" alt="Day 1: the tank is full">
+<img class="day" style="left:480px" src="img/day4.jpg" alt="Day 4: the tank is two thirds full">
+<img class="day" style="left:960px" src="img/day7.jpg" alt="Day 7: the tank is one third full">
+<img class="day" style="left:1440px" src="img/day10.jpg" alt="Day 10: the tank is almost empty">
+<div class="shade" style="top:250px;height:830px;background:linear-gradient(to bottom, rgba(20,30,44,0.45), rgba(34,18,6,0) 26%, rgba(34,18,6,0) 80%, rgba(34,18,6,0.8))"></div>
+<p class="label" style="left:32px">Day 1</p><p class="litres" style="left:32px">1,050 litres</p>
+<p class="label" style="left:512px">Day 4</p><p class="litres" style="left:512px">695 litres</p>
+<p class="label" style="left:992px">Day 7</p><p class="litres" style="left:992px">386 litres</p>
+<p class="label" style="left:1472px">Day 10</p><p class="litres" style="left:1472px">31 litres</p>
+<p class="source" style="left:32px;bottom:36px;width:1850px">50 people in Liwa, outage from 1 March 2021. We simulated an outage from each day of 16 years: all 5,785 ran dry, usually on day 10, at the earliest on day 8.</p>
+</section>
+
+<section id="tool">
+<img class="bg" src="img/blur.jpg" alt="">
+<div class="text" style="top:130px;width:740px"><h1 style="font-size:104px">Answer 3<br>questions.<br>Know what<br>to buy.</h1>
+<p class="sub">Where? How many people?<br>How big is the tank?</p>
+<p class="sub" style="font-size:36px;margin-top:70px;width:700px">It sells nothing. If a bigger tank is better, it tells you. We found no other public tool that follows your tank through an outage.</p>
+<p class="sub" style="font-size:36px;width:700px"><b>Free, on any phone.</b></p></div>
+<div class="phone" style="left:870px;top:50px"><img src="img/phone-en.jpg" alt="Tawi in English. The answer for Liwa: 6 to 9 machines, not 1. Below, the tank of the brochure plan is empty and the tank of the Tawi plan is full."></div>
+<div class="phone" style="left:1392px;top:50px"><img src="img/phone-table.jpg" alt="The Tawi website: a table that shows how many machines each tank size needs, from 3 days to 60 days."></div>
+</section>
+
+<section id="proof">
+<div class="text" style="top:54px"><h2 style="font-size:88px">Simulated in 8 towns: Tawi never ran dry</h2></div>
+<img src="img/proof.png" alt="Each stripe is an outage that starts on one day of 2020 to 2025. The brochure plan ran dry for each start day in all 8 towns. The Tawi plan did not run dry for any start day." style="position:absolute;left:90px;top:196px;width:1740px;height:760px">
+<p class="source">Each stripe is a 60-day outage. Red: the tank ran dry (darker: sooner). Blue: water each day. The plans use weather of 2010 to 2019 only.</p>
+</section>
+
+<section id="next">
+<img class="bg" src="img/dusk.jpg" alt="The camp with one machine in the evening. The windows have light. 3D illustration.">
+<div class="shade" style="background:linear-gradient(to bottom, rgba(34,18,6,0.62), rgba(34,18,6,0.20) 45%, rgba(34,18,6,0.35) 60%, rgba(34,18,6,0.45))"></div>
+<div class="text" style="top:76px"><h1>We ask for 1 machine<br>and 1 site in Liwa</h1>
+<p class="sub" style="width:1700px">Today this is a simulation. 60 days with a real machine answer two questions:<br><b>Does it stop in very dry air? How much electricity does it use?</b></p></div>
+<p class="source">The tool works today and costs almost nothing to keep online. 3D illustration.</p>
+</section>
+
+<section id="try">
+<img class="bg" src="img/dune.jpg" alt="A person on a high dune in Liwa at sunset">
+<div class="shade" style="background:linear-gradient(to right, rgba(34,18,6,0.15), rgba(34,18,6,0.35))"></div>
+<div class="text" style="top:600px;width:1250px"><h1 style="font-size:150px">Know before<br>the water stops.</h1></div>
+<div style="position:absolute;left:1330px;top:250px;width:480px;height:580px;background:#fdfcfa;border-radius:24px;color:#1d130c;text-align:center">
+<img src="img/qr.svg" alt="QR code for jamesjoshua-k.github.io/tawi" style="width:420px;height:420px;margin-top:30px">
+<p style="font-size:34px;font-weight:600;margin-top:10px">Try it now</p>
+<p style="font-size:26px;margin-top:8px">jamesjoshua-k.github.io/tawi</p></div>
+<p class="source">Tawi <span lang="ar">طوي</span>, by James Joshua Koshy. Photo: Eugfralan2, CC BY-SA 4.0.</p>
+</section>
+
+</body>
+</html>

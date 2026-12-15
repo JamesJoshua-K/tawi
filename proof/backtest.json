@@ -1,0 +1,1501 @@
+{
+ "demand_litres_day": 150.0,
+ "rated_litres_day": 150.0,
+ "outage_days": 60,
+ "cases": [
+  {
+   "place": "liwa",
+   "name": "Liwa (Mezaira'a)",
+   "tank_days": 7,
+   "mean_yield_design": 0.307,
+   "worst_month_yield_design": 0.201,
+   "machines": {
+    "brochure": 1,
+    "monthly": 5,
+    "tawi": 9
+   },
+   "later": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 10
+    },
+    "monthly": {
+     "dry": 0.1003,
+     "median_dry_day": 36
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "fresh": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 10
+    },
+    "monthly": {
+     "dry": 0.0,
+     "median_dry_day": null
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "tawi_if_real_machine_is": {
+    "low": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "high": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   },
+   "if_machine_works_in_dry_air": {
+    "machines": {
+     "brochure": 1,
+     "monthly": 5,
+     "tawi": 6
+    },
+    "later": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 10
+     },
+     "monthly": {
+      "dry": 0.0103,
+      "median_dry_day": 49
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "fresh": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 10
+     },
+     "monthly": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   }
+  },
+  {
+   "place": "hameem",
+   "name": "Hameem",
+   "tank_days": 7,
+   "mean_yield_design": 0.298,
+   "worst_month_yield_design": 0.195,
+   "machines": {
+    "brochure": 1,
+    "monthly": 6,
+    "tawi": 10
+   },
+   "later": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 10
+    },
+    "monthly": {
+     "dry": 0.0,
+     "median_dry_day": null
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "fresh": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 10
+    },
+    "monthly": {
+     "dry": 0.0,
+     "median_dry_day": null
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "tawi_if_real_machine_is": {
+    "low": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "high": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   },
+   "if_machine_works_in_dry_air": {
+    "machines": {
+     "brochure": 1,
+     "monthly": 5,
+     "tawi": 7
+    },
+    "later": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 10
+     },
+     "monthly": {
+      "dry": 0.022,
+      "median_dry_day": 49
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "fresh": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 10
+     },
+     "monthly": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   }
+  },
+  {
+   "place": "madinat_zayed",
+   "name": "Madinat Zayed",
+   "tank_days": 7,
+   "mean_yield_design": 0.401,
+   "worst_month_yield_design": 0.293,
+   "machines": {
+    "brochure": 1,
+    "monthly": 4,
+    "tawi": 5
+   },
+   "later": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 12
+    },
+    "monthly": {
+     "dry": 0.0,
+     "median_dry_day": null
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "fresh": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 11
+    },
+    "monthly": {
+     "dry": 0.0,
+     "median_dry_day": null
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "tawi_if_real_machine_is": {
+    "low": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "high": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   },
+   "if_machine_works_in_dry_air": {
+    "machines": {
+     "brochure": 1,
+     "monthly": 4,
+     "tawi": 4
+    },
+    "later": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 12
+     },
+     "monthly": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "fresh": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 11
+     },
+     "monthly": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   }
+  },
+  {
+   "place": "ghayathi",
+   "name": "Ghayathi",
+   "tank_days": 7,
+   "mean_yield_design": 0.406,
+   "worst_month_yield_design": 0.285,
+   "machines": {
+    "brochure": 1,
+    "monthly": 4,
+    "tawi": 5
+   },
+   "later": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 12
+    },
+    "monthly": {
+     "dry": 0.0,
+     "median_dry_day": null
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "fresh": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 12
+    },
+    "monthly": {
+     "dry": 0.0,
+     "median_dry_day": null
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "tawi_if_real_machine_is": {
+    "low": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "high": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   },
+   "if_machine_works_in_dry_air": {
+    "machines": {
+     "brochure": 1,
+     "monthly": 4,
+     "tawi": 5
+    },
+    "later": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 12
+     },
+     "monthly": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "fresh": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 12
+     },
+     "monthly": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   }
+  },
+  {
+   "place": "mirfa",
+   "name": "Al Mirfa",
+   "tank_days": 7,
+   "mean_yield_design": 0.539,
+   "worst_month_yield_design": 0.394,
+   "machines": {
+    "brochure": 1,
+    "monthly": 3,
+    "tawi": 3
+   },
+   "later": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 15
+    },
+    "monthly": {
+     "dry": 0.0,
+     "median_dry_day": null
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "fresh": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 14
+    },
+    "monthly": {
+     "dry": 0.0,
+     "median_dry_day": null
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "tawi_if_real_machine_is": {
+    "low": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "high": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   },
+   "if_machine_works_in_dry_air": {
+    "machines": {
+     "brochure": 1,
+     "monthly": 3,
+     "tawi": 3
+    },
+    "later": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 15
+     },
+     "monthly": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "fresh": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 14
+     },
+     "monthly": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   }
+  },
+  {
+   "place": "ruwais",
+   "name": "Al Ruwais",
+   "tank_days": 7,
+   "mean_yield_design": 0.527,
+   "worst_month_yield_design": 0.373,
+   "machines": {
+    "brochure": 1,
+    "monthly": 3,
+    "tawi": 3
+   },
+   "later": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 15
+    },
+    "monthly": {
+     "dry": 0.0,
+     "median_dry_day": null
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "fresh": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 14
+    },
+    "monthly": {
+     "dry": 0.0,
+     "median_dry_day": null
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "tawi_if_real_machine_is": {
+    "low": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "high": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   },
+   "if_machine_works_in_dry_air": {
+    "machines": {
+     "brochure": 1,
+     "monthly": 3,
+     "tawi": 3
+    },
+    "later": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 15
+     },
+     "monthly": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "fresh": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 14
+     },
+     "monthly": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   }
+  },
+  {
+   "place": "sila",
+   "name": "Al Sila",
+   "tank_days": 7,
+   "mean_yield_design": 0.563,
+   "worst_month_yield_design": 0.382,
+   "machines": {
+    "brochure": 1,
+    "monthly": 3,
+    "tawi": 4
+   },
+   "later": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 16
+    },
+    "monthly": {
+     "dry": 0.0,
+     "median_dry_day": null
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "fresh": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 16
+    },
+    "monthly": {
+     "dry": 0.0,
+     "median_dry_day": null
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "tawi_if_real_machine_is": {
+    "low": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "high": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   },
+   "if_machine_works_in_dry_air": {
+    "machines": {
+     "brochure": 1,
+     "monthly": 3,
+     "tawi": 4
+    },
+    "later": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 16
+     },
+     "monthly": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "fresh": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 16
+     },
+     "monthly": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   }
+  },
+  {
+   "place": "delma",
+   "name": "Delma Island",
+   "tank_days": 7,
+   "mean_yield_design": 0.597,
+   "worst_month_yield_design": 0.416,
+   "machines": {
+    "brochure": 1,
+    "monthly": 3,
+    "tawi": 3
+   },
+   "later": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 16
+    },
+    "monthly": {
+     "dry": 0.0,
+     "median_dry_day": null
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "fresh": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 15
+    },
+    "monthly": {
+     "dry": 0.0,
+     "median_dry_day": null
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "tawi_if_real_machine_is": {
+    "low": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "high": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   },
+   "if_machine_works_in_dry_air": {
+    "machines": {
+     "brochure": 1,
+     "monthly": 3,
+     "tawi": 3
+    },
+    "later": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 16
+     },
+     "monthly": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "fresh": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 15
+     },
+     "monthly": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   }
+  },
+  {
+   "place": "liwa",
+   "name": "Liwa (Mezaira'a)",
+   "tank_days": 3,
+   "mean_yield_design": 0.307,
+   "worst_month_yield_design": 0.201,
+   "machines": {
+    "brochure": 1,
+    "monthly": 5,
+    "tawi": null
+   },
+   "later": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 4
+    },
+    "monthly": {
+     "dry": 0.3113,
+     "median_dry_day": 23
+    }
+   },
+   "fresh": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 4
+    },
+    "monthly": {
+     "dry": 0.3382,
+     "median_dry_day": 23
+    }
+   },
+   "tawi_if_real_machine_is": {},
+   "if_machine_works_in_dry_air": {
+    "machines": {
+     "brochure": 1,
+     "monthly": 5,
+     "tawi": 26
+    },
+    "later": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 4
+     },
+     "monthly": {
+      "dry": 0.2654,
+      "median_dry_day": 26
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "fresh": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 4
+     },
+     "monthly": {
+      "dry": 0.08,
+      "median_dry_day": 15
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   }
+  },
+  {
+   "place": "hameem",
+   "name": "Hameem",
+   "tank_days": 3,
+   "mean_yield_design": 0.298,
+   "worst_month_yield_design": 0.195,
+   "machines": {
+    "brochure": 1,
+    "monthly": 6,
+    "tawi": null
+   },
+   "later": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 4
+    },
+    "monthly": {
+     "dry": 0.2443,
+     "median_dry_day": 24
+    }
+   },
+   "fresh": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 4
+    },
+    "monthly": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "tawi_if_real_machine_is": {},
+   "if_machine_works_in_dry_air": {
+    "machines": {
+     "brochure": 1,
+     "monthly": 5,
+     "tawi": 27
+    },
+    "later": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 4
+     },
+     "monthly": {
+      "dry": 0.2405,
+      "median_dry_day": 25
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "fresh": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 4
+     },
+     "monthly": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   }
+  },
+  {
+   "place": "madinat_zayed",
+   "name": "Madinat Zayed",
+   "tank_days": 3,
+   "mean_yield_design": 0.401,
+   "worst_month_yield_design": 0.293,
+   "machines": {
+    "brochure": 1,
+    "monthly": 4,
+    "tawi": 18
+   },
+   "later": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 5
+    },
+    "monthly": {
+     "dry": 0.2166,
+     "median_dry_day": 28
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "fresh": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 5
+    },
+    "monthly": {
+     "dry": 0.0,
+     "median_dry_day": null
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "tawi_if_real_machine_is": {
+    "low": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "high": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   },
+   "if_machine_works_in_dry_air": {
+    "machines": {
+     "brochure": 1,
+     "monthly": 4,
+     "tawi": 14
+    },
+    "later": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 5
+     },
+     "monthly": {
+      "dry": 0.2011,
+      "median_dry_day": 30
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "fresh": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 5
+     },
+     "monthly": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   }
+  },
+  {
+   "place": "ghayathi",
+   "name": "Ghayathi",
+   "tank_days": 3,
+   "mean_yield_design": 0.406,
+   "worst_month_yield_design": 0.285,
+   "machines": {
+    "brochure": 1,
+    "monthly": 4,
+    "tawi": 30
+   },
+   "later": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 5
+    },
+    "monthly": {
+     "dry": 0.2396,
+     "median_dry_day": 29
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "fresh": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 5
+    },
+    "monthly": {
+     "dry": 0.08,
+     "median_dry_day": 15
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "tawi_if_real_machine_is": {
+    "low": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "high": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   },
+   "if_machine_works_in_dry_air": {
+    "machines": {
+     "brochure": 1,
+     "monthly": 4,
+     "tawi": 19
+    },
+    "later": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 5
+     },
+     "monthly": {
+      "dry": 0.211,
+      "median_dry_day": 29
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "fresh": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 5
+     },
+     "monthly": {
+      "dry": 0.08,
+      "median_dry_day": 15
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   }
+  },
+  {
+   "place": "mirfa",
+   "name": "Al Mirfa",
+   "tank_days": 3,
+   "mean_yield_design": 0.539,
+   "worst_month_yield_design": 0.394,
+   "machines": {
+    "brochure": 1,
+    "monthly": 3,
+    "tawi": 4
+   },
+   "later": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 6
+    },
+    "monthly": {
+     "dry": 0.0263,
+     "median_dry_day": 32
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "fresh": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 6
+    },
+    "monthly": {
+     "dry": 0.0,
+     "median_dry_day": null
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "tawi_if_real_machine_is": {
+    "low": {
+     "later": {
+      "dry": 0.0263,
+      "median_dry_day": 32
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "high": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   },
+   "if_machine_works_in_dry_air": {
+    "machines": {
+     "brochure": 1,
+     "monthly": 3,
+     "tawi": 4
+    },
+    "later": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 6
+     },
+     "monthly": {
+      "dry": 0.0263,
+      "median_dry_day": 32
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "fresh": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 6
+     },
+     "monthly": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   }
+  },
+  {
+   "place": "ruwais",
+   "name": "Al Ruwais",
+   "tank_days": 3,
+   "mean_yield_design": 0.527,
+   "worst_month_yield_design": 0.373,
+   "machines": {
+    "brochure": 1,
+    "monthly": 3,
+    "tawi": 4
+   },
+   "later": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 6
+    },
+    "monthly": {
+     "dry": 0.0258,
+     "median_dry_day": 33
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "fresh": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 6
+    },
+    "monthly": {
+     "dry": 0.0,
+     "median_dry_day": null
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "tawi_if_real_machine_is": {
+    "low": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "high": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   },
+   "if_machine_works_in_dry_air": {
+    "machines": {
+     "brochure": 1,
+     "monthly": 3,
+     "tawi": 4
+    },
+    "later": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 6
+     },
+     "monthly": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "fresh": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 6
+     },
+     "monthly": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   }
+  },
+  {
+   "place": "sila",
+   "name": "Al Sila",
+   "tank_days": 3,
+   "mean_yield_design": 0.563,
+   "worst_month_yield_design": 0.382,
+   "machines": {
+    "brochure": 1,
+    "monthly": 3,
+    "tawi": 11
+   },
+   "later": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 6
+    },
+    "monthly": {
+     "dry": 0.0,
+     "median_dry_day": null
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "fresh": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 6
+    },
+    "monthly": {
+     "dry": 0.0,
+     "median_dry_day": null
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "tawi_if_real_machine_is": {
+    "low": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "high": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   },
+   "if_machine_works_in_dry_air": {
+    "machines": {
+     "brochure": 1,
+     "monthly": 3,
+     "tawi": 11
+    },
+    "later": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 6
+     },
+     "monthly": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "fresh": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 6
+     },
+     "monthly": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   }
+  },
+  {
+   "place": "delma",
+   "name": "Delma Island",
+   "tank_days": 3,
+   "mean_yield_design": 0.597,
+   "worst_month_yield_design": 0.416,
+   "machines": {
+    "brochure": 1,
+    "monthly": 3,
+    "tawi": 5
+   },
+   "later": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 6
+    },
+    "monthly": {
+     "dry": 0.0,
+     "median_dry_day": null
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "fresh": {
+    "brochure": {
+     "dry": 1.0,
+     "median_dry_day": 6
+    },
+    "monthly": {
+     "dry": 0.0,
+     "median_dry_day": null
+    },
+    "tawi": {
+     "dry": 0.0,
+     "median_dry_day": null
+    }
+   },
+   "tawi_if_real_machine_is": {
+    "low": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "high": {
+     "later": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "fresh": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   },
+   "if_machine_works_in_dry_air": {
+    "machines": {
+     "brochure": 1,
+     "monthly": 3,
+     "tawi": 5
+    },
+    "later": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 6
+     },
+     "monthly": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    },
+    "fresh": {
+     "brochure": {
+      "dry": 1.0,
+      "median_dry_day": 6
+     },
+     "monthly": {
+      "dry": 0.0,
+      "median_dry_day": null
+     },
+     "tawi": {
+      "dry": 0.0,
+      "median_dry_day": null
+     }
+    }
+   }
+  }
+ ]
+}

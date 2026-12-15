@@ -1,0 +1,280 @@
+1
+00:00:00,542 --> 00:00:02,467
+This is Liwa, in Al Dhafra.
+
+2
+00:00:02,417 --> 00:00:04,442
+The edge of the Empty Quarter.
+
+3
+00:00:04,285 --> 00:00:06,935
+In July 2011, most of Ghayathi,
+
+4
+00:00:06,885 --> 00:00:08,110
+another town here,
+
+5
+00:00:08,060 --> 00:00:10,185
+had no water for two days.
+
+6
+00:00:10,214 --> 00:00:13,589
+And in 2008, a red tide hit the Gulf.
+
+7
+00:00:13,539 --> 00:00:16,314
+Some desalination plants were closed or slowed
+
+8
+00:00:16,264 --> 00:00:17,989
+for almost two months.
+
+9
+00:00:18,051 --> 00:00:19,563
+Now picture a camp out here.
+
+10
+00:00:19,513 --> 00:00:20,876
+Fifty people.
+
+11
+00:00:20,653 --> 00:00:22,590
+You can buy a machine that makes drinking
+
+12
+00:00:22,540 --> 00:00:24,178
+water out of the air.
+
+13
+00:00:24,128 --> 00:00:26,840
+The brochure says one is enough for all of them.
+
+14
+00:00:26,790 --> 00:00:28,378
+So you buy one.
+
+15
+00:00:28,418 --> 00:00:30,093
+Then the water stops.
+
+16
+00:00:30,089 --> 00:00:30,714
+Day one.
+
+17
+00:00:30,664 --> 00:00:32,139
+The tank is full.
+
+18
+00:00:32,337 --> 00:00:33,162
+Day five.
+
+19
+00:00:33,112 --> 00:00:34,862
+Almost half is gone.
+
+20
+00:00:35,476 --> 00:00:36,226
+Day ten.
+
+21
+00:00:36,176 --> 00:00:37,301
+Empty.
+
+22
+00:00:37,813 --> 00:00:39,388
+And that's not bad luck.
+
+23
+00:00:39,338 --> 00:00:41,550
+We simulated an outage from every day of
+
+24
+00:00:41,500 --> 00:00:42,925
+sixteen years.
+
+25
+00:00:42,875 --> 00:00:46,288
+In Liwa, this plan failed every single time.
+
+26
+00:00:46,340 --> 00:00:46,864
+Why?
+
+27
+00:00:46,814 --> 00:00:48,602
+The brochure number is for warm,
+
+28
+00:00:48,552 --> 00:00:49,764
+humid air.
+
+29
+00:00:49,714 --> 00:00:51,165
+Liwa is dry.
+
+30
+00:00:51,115 --> 00:00:52,390
+Here, on average,
+
+31
+00:00:52,340 --> 00:00:54,377
+a machine for fifty people gives enough for
+
+32
+00:00:54,327 --> 00:00:55,652
+about fifteen.
+
+33
+00:00:55,602 --> 00:00:56,740
+In the driest weeks,
+
+34
+00:00:56,690 --> 00:00:57,914
+much less.
+
+35
+00:00:58,026 --> 00:00:59,301
+So we built Tawi.
+
+36
+00:00:59,251 --> 00:01:01,851
+It's the old word here for a water well.
+
+37
+00:01:01,777 --> 00:01:03,127
+You tell it three things.
+
+38
+00:01:03,077 --> 00:01:03,777
+Where you are.
+
+39
+00:01:03,727 --> 00:01:04,827
+How many people.
+
+40
+00:01:04,777 --> 00:01:06,627
+And how big your tank is.
+
+41
+00:01:06,501 --> 00:01:09,038
+For this camp, it says six to nine machines.
+
+42
+00:01:08,988 --> 00:01:10,176
+Not one.
+
+43
+00:01:10,172 --> 00:01:12,772
+The machine may stop in very dry air.
+
+44
+00:01:12,722 --> 00:01:14,097
+Then you need nine.
+
+45
+00:01:14,047 --> 00:01:16,372
+If the seller can prove that it keeps working,
+
+46
+00:01:16,322 --> 00:01:17,584
+six is enough.
+
+47
+00:01:17,534 --> 00:01:19,472
+So now you know what to ask.
+
+48
+00:01:19,565 --> 00:01:21,165
+Let's run the same outage again,
+
+49
+00:01:21,115 --> 00:01:22,340
+with nine.
+
+50
+00:01:22,427 --> 00:01:23,602
+Dry weeks come.
+
+51
+00:01:23,552 --> 00:01:25,752
+The tank drops, and it recovers.
+
+52
+00:01:25,702 --> 00:01:26,827
+Sixty days later,
+
+53
+00:01:26,777 --> 00:01:28,402
+there is still water.
+
+54
+00:01:28,774 --> 00:01:30,574
+And Tawi sells nothing.
+
+55
+00:01:30,524 --> 00:01:32,599
+If a bigger tank is the better answer,
+
+56
+00:01:32,549 --> 00:01:33,824
+it tells you.
+
+57
+00:01:33,648 --> 00:01:36,048
+It works in Arabic and in English.
+
+58
+00:01:35,802 --> 00:01:38,627
+And it sends the plan to your team on WhatsApp.
+
+59
+00:01:38,646 --> 00:01:40,896
+We made each plan with ten years of weather,
+
+60
+00:01:40,846 --> 00:01:43,508
+and tested it on years it had never seen.
+
+61
+00:01:43,458 --> 00:01:44,746
+Eight towns.
+
+62
+00:01:44,696 --> 00:01:47,408
+The brochure plan ran dry in all of them.
+
+63
+00:01:47,358 --> 00:01:49,346
+Tawi's plan never did.
+
+64
+00:01:49,437 --> 00:01:50,812
+This is a simulation,
+
+65
+00:01:50,762 --> 00:01:52,187
+with real weather.
+
+66
+00:01:52,137 --> 00:01:53,887
+The next step is a real machine,
+
+67
+00:01:53,837 --> 00:01:55,925
+in Liwa, for sixty days.
+
+68
+00:01:55,875 --> 00:01:58,037
+That is what we are asking for.
+
+69
+00:01:58,063 --> 00:01:58,638
+Tawi.
+
+70
+00:01:58,588 --> 00:02:00,513
+Know before the water stops.
+

@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tawi video stage</title>
+<style>
+@font-face { font-family: Rubik; font-weight: 400 800; src: url("/site/fonts/rubik-arabic.woff2") format("woff2"); unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: Rubik; font-weight: 400 800; src: url("/site/fonts/rubik-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+2212; }
+* { box-sizing: border-box; margin: 0; }
+body { width: 1920px; height: 1080px; overflow: hidden; background: #10151b; color: #fdfcfa; font-family: Rubik, sans-serif; }
+.full { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+#picture { object-fit: cover; transform-origin: 50% 50%; }
+#shade { background: #1d130c; opacity: 0; }
+#corner { background: radial-gradient(ellipse 1000px 620px at 130px 130px, rgb(34 18 6 / .72), rgb(34 18 6 / 0) 100%); opacity: 0; }
+#low { background: linear-gradient(to top, rgb(24 14 6 / .66), rgb(24 14 6 / 0) 30%); }
+.on { position: absolute; opacity: 0; will-change: transform, opacity; }
+.huge { font-weight: 700; letter-spacing: -.025em; line-height: .98; }
+.soft { text-shadow: 0 2px 30px rgb(20 12 4 / .45); }
+#caption { position: absolute; left: 0; right: 0; bottom: 52px; text-align: center; font-size: 43px; font-weight: 500; text-shadow: 0 1px 4px rgb(8 12 18 / .85), 0 0 24px rgb(8 12 18 / .6); }
+.small { font-size: 25px; font-weight: 400; opacity: .92; }
+canvas { position: absolute; }
+
+#paper { width: 560px; padding: 46px 50px 40px; background: #fbfbf9; color: #17212b; border-radius: 12px; box-shadow: 0 30px 70px rgb(40 22 6 / .38); }
+#paper h3 { font-size: 33px; font-weight: 600; line-height: 1.2; }
+#paper .litres { font-size: 150px; font-weight: 700; letter-spacing: -.04em; line-height: 1.05; color: #1558b0; margin-top: 12px; }
+#paper .per { font-size: 37px; font-weight: 500; }
+#paper .print { margin-top: 34px; font-size: 21px; color: #55616d; position: relative; width: max-content; transform-origin: 0 50%; }
+#paper .mark { position: absolute; inset: -5px -9px; background: #ffd84d; border-radius: 4px; transform-origin: 0 50%; transform: scaleX(0); }
+#paper .print span { position: relative; }
+
+#phone { width: 494px; height: 980px; left: 1230px; top: 50px; border-radius: 62px; background: #14181d; padding: 16px; box-shadow: 0 40px 90px rgb(6 10 16 / .55), inset 0 0 0 2px #3d454e; }
+#phone img { width: 462px; height: 948px; border-radius: 48px; display: block; }
+.answer { font-size: 44px; font-weight: 400; line-height: 1.25; }
+.answer b { display: block; font-size: 104px; font-weight: 700; letter-spacing: -.025em; line-height: 1.05; }
+#bubble { width: 730px; padding: 34px 40px; background: #d9fdd3; color: #111b21; border-radius: 26px 26px 26px 6px; font-size: 27px; line-height: 1.42; white-space: pre-line; box-shadow: 0 26px 60px rgb(6 10 16 / .4); }
+#bubble b { font-size: 33px; }
+.towns { font-size: 25px; font-weight: 500; }
+.towns div { height: 40px; line-height: 40px; }
+</style>
+</head>
+<body>
+<img id="picture" class="full" alt="">
+<div id="shade" class="full"></div>
+<div id="low" class="full"></div>
+<div id="corner" class="full"></div>
+
+<div id="pin" class="on" style="left:0;top:0"><div style="width:30px;height:30px;border-radius:50%;border:6px solid #fff;margin:-15px 0 0 -15px;box-shadow:0 2px 18px rgb(60 25 0 / .6)"></div></div>
+<div id="liwa" class="on huge soft" style="font-size:150px">Liwa</div>
+
+<div id="date" class="on huge soft" style="left:120px;top:150px;font-size:150px">Ghayathi<br>July 2011</div>
+<div id="two" class="on huge soft" style="left:120px;top:520px;font-size:96px">2 days with no water</div>
+<div id="press" class="on small soft" style="left:124px;top:640px">in most of the town. Source: The National</div>
+
+<div id="red" class="on huge soft" style="left:120px;top:300px;font-size:150px">2008: red tide</div>
+<div id="months" class="on huge soft" style="left:120px;top:650px;font-size:110px">for almost 2 months<div class="small" style="letter-spacing:0;margin-top:26px">Source: Harte Research Institute</div></div>
+<div id="paper2" class="on soft" style="left:124px;top:490px;font-size:50px;font-weight:500;line-height:1.3">Some Gulf desalination plants<br>closed or slowed</div>
+
+<div id="fifty" class="on huge soft" style="left:120px;top:110px;font-size:190px">50 people</div>
+
+<div id="paper" class="on">
+  <h3>Water from air.<br>One machine makes</h3>
+  <div class="litres">150 L*</div>
+  <div class="per">every day</div>
+  <div class="print"><div class="mark"></div><span>* at 30&nbsp;°C and 80% humidity</span></div>
+</div>
+
+<div id="day" class="on soft" style="left:110px;top:80px"><div id="day-n" class="huge" style="font-size:210px"></div><div id="day-l" style="font-size:56px;font-weight:500;margin-top:10px"></div></div>
+
+<canvas id="dots" width="1740" height="700" style="left:90px;top:196px;opacity:0"></canvas>
+<div id="dots-title" class="on huge" style="left:90px;top:74px;font-size:80px"></div>
+
+<div id="fifteen" class="on soft" style="left:110px;top:70px"><div class="huge" style="font-size:170px">50 people?</div></div>
+<div id="fifteen2" class="on soft" style="left:110px;top:70px"><div class="huge" style="font-size:170px">About 15.</div><div style="font-size:36px;font-weight:500;margin-top:14px">Our calculation, average of 2010 to 2025</div></div>
+
+<div id="driest" class="on soft" style="left:110px;top:70px"><div class="huge" style="font-size:140px">Driest weeks:<br>much less.</div></div>
+
+<div id="logo" class="on huge soft" style="left:0;width:1920px;text-align:center;top:300px;font-size:330px;direction:rtl">طوي</div>
+<div id="logo2" class="on huge soft" style="left:0;width:1920px;text-align:center;top:690px;font-size:120px">Tawi</div>
+
+<div id="phone" class="on"><img alt=""></div>
+<div id="a1" class="on answer" style="left:150px;top:200px"><b>Where?</b></div>
+<div id="a2" class="on answer" style="left:150px;top:380px"><b>How many people?</b></div>
+<div id="a3" class="on answer" style="left:150px;top:560px"><b>How big a tank?</b></div>
+<div id="b1" class="on huge" style="left:140px;top:270px;font-size:320px">6 to 9</div>
+<div id="b2" class="on huge" style="left:152px;top:610px;font-size:130px;color:#a9c9ee">not 1</div>
+<div id="c1" class="on answer" style="left:150px;top:200px"><b style="font-size:230px">9</b>if the machine stops<br>in very dry air</div>
+<div id="c2" class="on answer" style="left:150px;top:560px"><b style="font-size:230px">6</b>if the seller can prove<br>that it keeps working</div>
+<div id="d1" class="on huge" style="left:140px;top:290px;font-size:124px;line-height:1.12">A bigger tank<br>is better?<br>It tells you.</div>
+<div id="d2" class="on huge" style="left:140px;top:300px;font-size:190px;line-height:1.25">العربية<br>English</div>
+<div id="bubble" class="on" style="left:140px;top:210px"></div>
+
+<canvas id="proof" width="1740" height="760" style="left:90px;top:150px;opacity:0"></canvas>
+
+<div id="ask" class="on huge soft" style="left:110px;top:96px;font-size:150px;line-height:1.06">1 real machine.<br>Liwa. 60 days.</div>
+<div id="end" class="on soft" style="left:0;width:1920px;text-align:center;top:110px"><div class="huge" style="font-size:230px">Tawi <span style="font-weight:700">طوي</span></div><div style="font-size:62px;font-weight:500;margin-top:84px">Know before the water stops.</div><div id="link" style="font-size:40px;margin-top:30px"></div></div>
+<div id="credits" class="on" style="left:0;width:1920px;text-align:center;bottom:34px;font-size:21px;line-height:1.5;font-weight:400"></div>
+
+<div id="caption"></div>
+<script type="module">
+const $ = (id) => document.getElementById(id);
+const DECK = new URLSearchParams(location.search).has("deck"); // the same chart for the slides, without the years of the plan
+const get = (url) => fetch(url).then((r) => r.json());
+const [time, script, outage, dots, message] = await Promise.all([get("/build/voice/timeline.json"), get("/video/script.json"),
+  get("/video/scene/outage.json"), get("/video/scene/dots.json"), fetch("/build/film/message_en.txt").then((r) => r.text())]);
+const L = Object.fromEntries(time.lines.map((l) => [l.id, l]));
+const clean = (w) => w.toLowerCase().replace(/[^a-z0-9']/g, "");
+/** The time of a word in a line of the voice. */
+const at = (id, word, skip = 0) => {
+  const hit = L[id].words.filter((w) => clean(w[2]) === word)[skip];
+  if (!hit) throw new Error(`${id}: ${word}`);
+  return hit[0];
+};
+const clamp = (x) => Math.min(1, Math.max(0, x));
+const ease = (x) => { const t = clamp(x); return 1 - (1 - t) ** 3; };
+const mix = (a, b, t) => a + (b - a) * t;
+
+// ---------------------------------------------------------------- the pictures
+const FPS = 30;
+const C = { // the cuts
+  dune: at("place", "the"), town: L.town.start - 0.2, tide: L.tide.start - 0.2, camp: L.camp.start - 0.2, buy: L.buy.start - 0.12, drain: L.stop.start - 0.2,
+  empty: L.luck.start - 0.15, grid: at("luck", "in"), why: L.why.start - 0.2, crowd: at("why", "liwa"), dry: at("why", "in") - 0.05, tawi: L.tawi.start - 0.2,
+  demo: L.ask3.start - 0.3, nine: L.again.start - 0.2, demo2: L.bigger.start - 0.35, proof: L.proof.start - 0.2, dusk: L.next.start - 0.25, end: L.end.start - 0.15,
+};
+export const total = L.end.end + 2.3;
+const shot = (name, from, count, offset = 0) => (t) => `/build/frames/${name}/${String(Math.min(count - 1, Math.max(0, Math.round((t - from) * FPS) + offset))).padStart(4, "0")}.jpg`;
+// The same, but the camera slows to a stop when the cut is longer than the shot
+const settle = (name, from, to, count) => (t) => {
+  const last = count - 1, length = Math.max(last, (to - from) * FPS), slow = 2 * last - length, s = Math.min(length, Math.max(0, (t - from) * FPS));
+  const n = s <= slow ? s : slow + (s - slow) - (s - slow) ** 2 / (2 * (length - slow));
+  return `/build/frames/${name}/${String(Math.round(n)).padStart(4, "0")}.jpg`;
+};
+const photo = (name) => () => `/video/photos/${name}.jpg`;
+// from, picture, zoom at the start and at the end, focus of the zoom, position of the crop
+const CUTS = [
+  [0, photo("satellite"), 1.0, 1.75, "47% 47%", "50% 45%"],
+  [C.dune, photo("dune"), 1.04, 1.12, "60% 50%", "50% 62%"],
+  [C.town, photo("haze"), 1.0, 1.08, "50% 100%", "50% 70%"],
+  [C.tide, photo("satellite"), 1.5, 1.62, "18% 0%", "50% 0%"],
+  [C.camp, shot("arrive", C.camp, 110)],
+  [C.buy, shot("buy", C.buy, 230)],
+  [C.drain, shot("drain", C.drain, 290)],
+  [C.empty, settle("empty", C.empty, C.grid, 130)],
+  [C.why, shot("buy", C.why, 230, 60)],
+  [C.crowd, shot("crowd", at("why", "about") + 0.35 - 7.75, 260)],
+  [C.dry, shot("empty", C.dry, 130)],
+  [C.tawi, photo("oasis"), 1.02, 1.1, "50% 60%", "50% 50%"],
+  [C.demo, shot("arrive", C.demo, 1)],
+  [C.nine, shot("nine", C.nine, 290)],
+  [C.demo2, shot("arrive", C.demo2, 1)],
+  [C.proof, shot("nine", C.proof, 1, 100)],
+  [C.dusk, settle("dusk", C.dusk, total, 249)],
+];
+const film = (name, from, count) => (t) => `/build/film/${name}/${String(Math.min(count - 1, Math.max(0, Math.round((t - from) * FPS)))).padStart(4, "0")}.jpg`;
+const FILMS = [[C.demo, C.nine, film("demo1", L.tawi.end + 0.1, window.DEMO1 ?? 489)], [C.demo2, C.proof, film("demo2", L.holds.end + 0.5, window.DEMO2 ?? 263)]];
+
+async function load(img, url) {
+  if (img.dataset.url === url) return;
+  img.dataset.url = url;
+  img.src = url;
+  await img.decode();
+}
+
+// ---------------------------------------------------------------- the words on the screen
+// id, from, to, way in: "up" (rises), "pop" (grows), "cut" (no movement)
+const WORDS = [
+  ["pin", at("place", "liwa") - 0.1, C.dune, "pop"], ["liwa", at("place", "liwa"), C.dune, "up"],
+  ["date", at("town", "july"), C.tide, "up"], ["two", at("town", "no"), C.tide, "up"], ["press", at("town", "no") + 0.35, C.tide, "up"],
+  ["red", at("tide", "red") - 0.1, C.camp, "up"], ["months", at("tide", "almost") - 0.1, C.camp, "up"], ["paper2", at("tide", "some"), C.camp, "up"],
+  ["fifty", at("camp", "fifty"), C.buy, "up"],
+  ["paper", at("buy", "brochure") - 0.15, C.drain, "paper"],
+  ["day", at("day1", "day"), C.empty, "cut"],
+  ["dots-title", C.grid + 0.1, C.why, "up"],
+  ["fifteen", at("why", "fifty"), at("why", "about"), "up"], ["fifteen2", at("why", "about"), C.dry, "cut"], ["driest", C.dry + 0.1, C.tawi, "up"],
+  ["logo", at("tawi", "tawi") - 0.05, C.demo, "pop"], ["logo2", at("tawi", "tawi") + 0.1, C.demo, "up"],
+  ["a1", at("ask3", "where"), L.answer.start, "up"], ["a2", at("ask3", "how"), L.answer.start, "up"], ["a3", at("ask3", "how", 1), L.answer.start, "up"],
+  ["b1", at("answer", "six") - 0.05, L.range.start - 0.15, "pop"], ["b2", at("answer", "not"), L.range.start - 0.15, "up"],
+  ["c1", at("range", "then"), C.nine, "up"], ["c2", at("range", "if"), C.nine, "up"],
+  ["d1", at("bigger", "if") - 0.1, L.arabic.start - 0.15, "up"], ["d2", L.arabic.start, L.share.start - 0.1, "up"], ["bubble", L.share.start + 0.9, C.proof, "pop"],
+  ["ask", at("next", "real", 1), C.end, "up"],
+  ["end", L.end.start, total + 1, "up"], ["credits", L.end.end + 0.1, total + 1, "cut"],
+];
+
+function words(t) {
+  for (const [id, from, to, way] of WORDS) {
+    const node = $(id);
+    const p = ease((t - from) / 0.45);
+    node.style.opacity = t < from || t >= to ? 0 : way === "cut" ? clamp((t - from) / 0.12) : p;
+    if (id === "pin") continue;
+    if (way === "up") node.style.transform = `translateY(${(1 - p) * 46}px)`;
+    if (way === "pop") node.style.transform = `scale(${mix(0.86, 1, p)})`;
+    if (way === "paper") node.style.transform = `translateY(${(1 - p) * 220}px) rotate(${mix(7, 2.2, p)}deg) scale(.88)`;
+  }
+}
+
+// ---------------------------------------------------------------- captions, from the word times
+const captions = [];
+/** The number of characters that stay until the end of the sentence. A short rest stays on the same line. */
+const rest = (list, i) => {
+  let n = 0;
+  for (let k = i + 1; k < list.length; k += 1) { n += list[k][2].length + 1; if (/[.?!]$/.test(list[k][2])) break; }
+  return n;
+};
+for (const line of time.lines) {
+  let part = [];
+  const spoken = line.text.replace("Al Dhafra", "Al\u00a0Dhafra").split(" "); // the same words with their punctuation
+  if (spoken.length === line.words.length) line.words.forEach((w, i) => { w[2] = spoken[i]; });
+  line.words.forEach((w, i) => {
+    part.push(w);
+    const text = part.map((x) => x[2]).join(" ");
+    const next = line.words[i + 1];
+    if (!next || /[.?!]$/.test(w[2]) || (/,$/.test(w[2]) && text.length > 16) || (`${text} ${next[2]}`.length > 46 && rest(line.words, i) > 14)) {
+      captions.push({ from: part[0][0] - 0.05, to: (next ? next[0] : w[1] + 0.35), text });
+      part = [];
+    }
+  });
+}
+window.captions = captions;
+
+// ---------------------------------------------------------------- one bar for each day of real weather
+const RED = ["#ff8a73", "#f9674f", "#ea4a36", "#d43427", "#b9231d"]; // dark: the tank ran dry sooner
+const red = (dry) => RED[Math.max(0, Math.min(4, Math.round((15 - dry) / 1.75)))];
+const isLeap = (y) => y % 4 === 0;
+const rowsOfYears = [];
+for (let y = dots.first_year, i = 0; i < dots.liwa_all.length; i += isLeap(y) ? 366 : 365, y += 1) rowsOfYears.push([y, i, isLeap(y) ? 366 : 365]);
+
+function drawGrid(t) {
+  const c = $("dots"), g = c.getContext("2d");
+  const on = t >= C.grid && t < C.why;
+  c.style.opacity = on ? 1 : 0;
+  if (!on) return;
+  const done = clamp((t - C.grid - 0.15) / Math.max(1, L.luck.end - C.grid - 0.5));
+  const n = Math.floor(done * dots.liwa_all.length);
+  g.clearRect(0, 0, 1740, 700);
+  g.font = "500 24px Rubik"; g.textBaseline = "middle";
+  const h = 42, x0 = 84, w = (1740 - x0) / 366;
+  rowsOfYears.forEach(([year, first, days], r) => {
+    g.fillStyle = "#e9eef3"; g.fillText(year, 0, r * h + 19);
+    for (let d = 0; d < days && first + d < dots.liwa_all.length; d += 1) {
+      g.fillStyle = first + d < n ? red(dots.liwa_all[first + d]) : "rgb(255 255 255 / .16)";
+      g.fillRect(x0 + d * w, r * h + 3, w + 0.35, h - 8);
+    }
+  });
+  $("dots-title").textContent = `${n.toLocaleString("en")} outages. ${n.toLocaleString("en")} dry tanks.`;
+}
+
+function drawProof(t) {
+  const c = $("proof"), g = c.getContext("2d");
+  const on = t >= C.proof && t < C.dusk;
+  c.style.opacity = on ? 1 : 0;
+  if (!on) return;
+  g.clearRect(0, 0, 1740, 760);
+  g.textBaseline = "middle";
+  const x0 = 360, x1 = 1740, split = DECK ? x0 - 10 : x0 + (x1 - x0) * 0.3, days = dots.towns[0].brochure.length, h = 36;
+  const made = ease((t - at("proof", "ten")) / 1.3), tested = clamp((t - at("proof", "tested")) / 0.5);
+  const bad = clamp((t - at("proof", "brochure")) / (L.proof.end - 2.0 - at("proof", "brochure"))), good = clamp((t - at("proof", "tawi's")) / 1.1);
+  const names = clamp((t - at("proof", "eight")) / 0.3);
+  const block = (y0, key, title, filled, show) => {
+    g.globalAlpha = show; g.fillStyle = "#fdfcfa"; g.font = "700 40px Rubik"; g.fillText(title, 0, y0 - 28);
+    dots.towns.forEach((town, r) => {
+      const y = y0 + r * h;
+      g.globalAlpha = show * Math.max(names, 0); g.font = "400 26px Rubik"; g.fillStyle = "#fdfcfa";
+      g.fillText(town.name.replace(" (Mezaira'a)", "").replace(" Island", ""), 0, y + 15);
+      g.textAlign = "right"; g.font = "600 26px Rubik"; g.fillText(key === "tawi" ? `${town.machines} machines` : "1 machine", x0 - 22, y + 15); g.textAlign = "left";
+      g.globalAlpha = show;
+      g.fillStyle = "rgb(255 255 255 / .34)"; if (!DECK) g.fillRect(x0, y, (split - x0) * made, h - 7);
+      g.fillStyle = "rgb(255 255 255 / .12)"; g.globalAlpha = show * tested; g.fillRect(split + 10, y, x1 - split - 10, h - 7); g.globalAlpha = show;
+      const width = x1 - split - 10;
+      for (let px = 0; px < Math.floor(filled * width); px += 1) {
+        const dry = town[key][Math.floor((px / width) * days)];
+        g.fillStyle = dry ? red(dry - (town.name.startsWith("Liwa") || town.name === "Hameem" ? 0 : 2)) : "#3f9bf5";
+        g.fillRect(split + 10 + px, y, 1, h - 7);
+      }
+    });
+    g.globalAlpha = 1;
+  };
+  block(96, "brochure", "Brochure plan", bad, 1);
+  block(472, "tawi", "Tawi plan", good, 1);
+  g.font = "500 30px Rubik"; g.fillStyle = "#fdfcfa";
+  g.globalAlpha = DECK ? 0 : clamp((t - at("proof", "ten")) / 0.4); g.fillText("2010 to 2019: make the plan", x0, 26);
+  g.globalAlpha = tested; g.fillText(DECK ? "Outages that start from 2020 to 2025" : "2020 to 2025: test it", split + 10, 26);
+  g.globalAlpha = 1;
+}
+
+// ---------------------------------------------------------------- one frame
+const DAYS = { drain: [[0, 1], [0.36, 1], [0.5, 5], [0.66, 5.6], [0.84, 10], [1, 10]], nine: [[0, 1], [0.2, 1], [0.72, 60], [1, 60]] }; // as in scene.py
+function dayAt(keys, x) {
+  for (let i = 1; i < keys.length; i += 1) {
+    const [a, d0] = keys[i - 1], [b, d1] = keys[i];
+    if (x <= b) { const u = clamp((x - a) / (b - a)); return d0 + (d1 - d0) * (b - a < 0.5 ? u * u * (3 - 2 * u) : u); }
+  }
+  return keys.at(-1)[1];
+}
+
+$("bubble").innerHTML = message.trim().split("\n").filter((l) => !l.startsWith("http")).map((l, i) => (i === 1 ? `<b>${l}</b>` : l)).join("\n");
+$("link").textContent = script.link ?? "";
+$("credits").innerHTML = script.credits ?? "";
+
+export async function seek(t) {
+  const cut = CUTS.findLast(([from]) => t >= from);
+  const next = CUTS[CUTS.indexOf(cut) + 1];
+  const [from, source, z0 = 1, z1 = 1, focus = "50% 50%", crop = "50% 50%"] = cut;
+  const jobs = [load($("picture"), source(t))];
+  const p = clamp((t - from) / ((next ? next[0] : total) - from));
+  const z = z0 * (z1 / z0) ** (p * (2 - p) * 0.6 + p * 0.4);
+  Object.assign($("picture").style, { transform: `scale(${z})`, transformOrigin: focus, objectPosition: crop });
+
+  const phone = FILMS.find(([a, b]) => t >= a && t < b);
+  $("phone").style.opacity = phone ? 1 : 0;
+  if (phone) {
+    jobs.push(load($("phone").firstChild, phone[2](t)));
+    const rise = phone === FILMS[0] ? ease((t - phone[0]) / 0.7) : 1;
+    $("phone").style.transform = `translateY(${(1 - rise) * 900}px)`;
+  }
+  const dark = phone ? 0.66 : t >= C.proof && t < C.dusk ? 0.86 : t >= C.grid && t < C.why ? 0.86 : t >= C.tawi && t < C.demo ? 0.34
+    : t >= C.tide && t < C.camp ? 0.42 : t >= C.town && t < C.tide ? 0.18 : t >= C.end ? 0.30 * clamp((t - C.end) / 0.5) : t >= C.why && t < C.crowd ? 0.35 : 0;
+  $("shade").style.opacity = dark;
+  $("picture").style.filter = phone || (t >= C.proof && t < C.dusk) || (t >= C.grid && t < C.why) ? "blur(16px)" : t >= C.why && t < C.crowd ? "blur(7px)" : "none";
+  words(t);
+
+  // Liwa on the satellite picture: the place moves with the zoom
+  const cover = Math.max(1920 / 1579, 1080 / 1186), fx = 0.47 * 1920, fy = 0.47 * 1080;
+  const px = 0.474 * 1579 * cover, py = 0.487 * 1186 * cover - (1186 * cover - 1080) * 0.45;
+  const x = fx + (px - fx) * z, y = fy + (py - fy) * z;
+  $("pin").style.transform = `translate(${x}px, ${y}px)`;
+  Object.assign($("liwa").style, { left: `${x + 44}px`, top: `${y - 190}px` });
+
+  // The brochure: its small print is the reason
+  const why = t >= C.why && t < C.crowd;
+  Object.assign($("paper").style, { left: why ? "610px" : "1330px", top: why ? "150px" : "110px" });
+  if (why) {
+    $("paper").style.opacity = 1;
+    const grow = ease((t - C.why) / 0.5);
+    $("paper").style.transform = `scale(${mix(1.0, 1.16, grow)}) rotate(0deg)`;
+  }
+  $("paper").querySelector(".mark").style.transform = `scaleX(${why ? ease((t - at("why", "warm") + 0.2) / 0.6) : 0})`;
+
+  // The day counter reads the same numbers as the 3D tank
+  const draining = t >= C.drain && t < C.empty, refilled = t >= C.nine && t < C.demo2;
+  if (draining || refilled) {
+    const [name, start, count, machines] = draining ? ["drain", C.drain, 290, "1"] : ["nine", C.nine, 290, "9"];
+    const day = dayAt(DAYS[name], Math.min(1, ((t - start) * FPS) / (count - 1)));
+    const whole = Math.floor(day + 0.001);
+    $("day-n").textContent = `Day ${whole}`;
+    $("day-l").textContent = `${Math.round(outage.morning_litres[machines][whole - 1]).toLocaleString("en")} litres left`;
+    $("day").style.color = draining && whole >= 10 ? "#ff8468" : "#fdfcfa";
+    if (refilled) $("day").style.opacity = clamp((t - C.nine - 0.3) / 0.2);
+  } else $("day").style.opacity = 0;
+
+  // A dark corner behind the words that stand on a light picture
+  const corner = [[C.tide, C.camp], [C.camp, C.buy], [C.drain, C.empty], [C.crowd, C.tawi], [C.nine, C.demo2], [C.dusk, C.end]].some(([a, b]) => t >= a && t < b);
+  $("corner").style.opacity = corner ? 1 : 0;
+  $("caption").style.right = phone ? "690px" : 0;
+
+  drawGrid(t);
+  drawProof(t);
+  const caption = captions.find((k) => t >= k.from && t < k.to);
+  $("caption").textContent = t >= C.end ? "" : caption?.text ?? "";
+  await Promise.all(jobs);
+}
+await document.fonts.load("700 40px Rubik", "Tawi"); await document.fonts.load("700 40px Rubik", "طوي");
+window.seek = seek; window.total = total; window.cuts = C;
+</script>
+</body>
+</html>

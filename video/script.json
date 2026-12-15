@@ -1,0 +1,130 @@
+{
+ "voice": "af_heart",
+ "speed": 1.0,
+ "sounds": {
+  "Liwa": "lˈiwə",
+  "Al Dhafra": "æl ðˈɑfɹə",
+  "Ghayathi": "ɡɑjˈɑθi",
+  "Tawi's": "tˈɑwiz",
+  "Tawi": "tˈɑwi"
+ },
+ "lines": [
+  {
+   "id": "place",
+   "after": 0.35,
+   "text": "This is Liwa, in Al Dhafra. The edge of the Empty Quarter."
+  },
+  {
+   "id": "town",
+   "after": 0.55,
+   "text": "In July 2011, most of Ghayathi, another town here, had no water for two days."
+  },
+  {
+   "id": "tide",
+   "after": 0.55,
+   "text": "And in 2008, a red tide hit the Gulf. Some desalination plants were closed or slowed for almost two months."
+  },
+  {
+   "id": "camp",
+   "after": 0.3,
+   "text": "Now picture a camp out here. Fifty people."
+  },
+  {
+   "id": "buy",
+   "after": 0.55,
+   "text": "You can buy a machine that makes drinking water out of the air. The brochure says one is enough for all of them. So you buy one."
+  },
+  {
+   "id": "stop",
+   "after": 0.45,
+   "text": "Then the water stops."
+  },
+  {
+   "id": "day1",
+   "after": 0.7,
+   "text": "Day one. The tank is full."
+  },
+  {
+   "id": "day5",
+   "after": 1.1,
+   "text": "Day five. Almost half is gone."
+  },
+  {
+   "id": "day10",
+   "after": 1.0,
+   "text": "Day ten. Empty."
+  },
+  {
+   "id": "luck",
+   "after": 0.55,
+   "text": "And that's not bad luck. We simulated an outage from every day of sixteen years. In Liwa, this plan failed every single time."
+  },
+  {
+   "id": "why",
+   "after": 0.55,
+   "text": "Why? The brochure number is for warm, humid air. Liwa is dry. Here, on average, a machine for fifty people gives enough for about fifteen. In the driest weeks, much less."
+  },
+  {
+   "id": "tawi",
+   "after": 0.45,
+   "text": "So we built Tawi. It's the old word here for a water well."
+  },
+  {
+   "id": "ask3",
+   "after": 0.35,
+   "text": "You tell it three things. Where you are. How many people. And how big your tank is."
+  },
+  {
+   "id": "answer",
+   "after": 0.5,
+   "text": "For this camp, it says six to nine machines. Not one."
+  },
+  {
+   "id": "range",
+   "after": 0.55,
+   "text": "The machine may stop in very dry air. Then you need nine. If the seller can prove that it keeps working, six is enough. So now you know what to ask."
+  },
+  {
+   "id": "again",
+   "after": 0.6,
+   "text": "Let's run the same outage again, with nine."
+  },
+  {
+   "id": "holds",
+   "after": 0.9,
+   "text": "Dry weeks come. The tank drops, and it recovers. Sixty days later, there is still water."
+  },
+  {
+   "id": "bigger",
+   "after": 0.35,
+   "text": "And Tawi sells nothing. If a bigger tank is the better answer, it tells you."
+  },
+  {
+   "id": "arabic",
+   "after": 0.25,
+   "text": "It works in Arabic and in English."
+  },
+  {
+   "id": "share",
+   "after": 0.55,
+   "text": "And it sends the plan to your team on WhatsApp."
+  },
+  {
+   "id": "proof",
+   "after": 0.6,
+   "text": "We made each plan with ten years of weather, and tested it on years it had never seen. Eight towns. The brochure plan ran dry in all of them. Tawi's plan never did."
+  },
+  {
+   "id": "next",
+   "after": 0.55,
+   "text": "This is a simulation, with real weather. The next step is a real machine, in Liwa, for sixty days. That is what we are asking for."
+  },
+  {
+   "id": "end",
+   "after": 2.2,
+   "text": "Tawi. Know before the water stops."
+  }
+ ],
+ "link": "jamesjoshua-k.github.io/tawi",
+ "credits": "The 3D camp is an illustration. Its tank levels come from our simulation. Photos: Eugfralan2, ShiluGeo1PU, Josephyousry (Wikimedia Commons, CC BY-SA 4.0).<br>Satellite picture: NASA MODIS. Weather: ERA5 through Open-Meteo. Voice: Kokoro (computer voice)."
+}
