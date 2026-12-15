@@ -6,6 +6,7 @@ const OUTAGE = 60; // days, as in pipeline/config.py
 const MARGIN = 1.1;
 const MOST = 40; // times the brochure number of machines
 const TANKS = [3, 5, 7, 10, 14, 30];
+const GALLON = 4.54609; // litres in one imperial gallon, the unit of most rooftop tanks in the UAE
 const LIMITS = { people: [1, 5000], litres: [1, 50], rated: [5, 20000] };
 const $ = (id) => document.getElementById(id);
 const cache = new Map();
@@ -46,6 +47,8 @@ function applyLanguage() {
   $("rated-help").textContent = t.ratedHelp;
   fillSelect("place", places.map((p) => [p.id, p[lang]]));
   fillSelect("tank", TANKS.map((d) => [d, t.tankDays(d)]));
+  fillSelect("tank-unit", [["l", t.unitLitres], ["gal", t.unitGallons]]);
+  $("tank-unit").setAttribute("aria-label", t.tankUnit);
   fillSelect("season", [["", t.anyMonth], ...t.months.map((name, i) => [i + 1, name])]);
 }
 
@@ -83,6 +86,15 @@ async function update() {
   if (people === null || litres === null || rated === null) { showStatus(t.fix); return; }
   const place = places.find((p) => p.id === $("place").value);
   const demand = people * litres;
+  // A tank size typed in litres or gallons selects the largest choice that the tank can fill.
+  const size = Number($("tank-size").value);
+  if ($("tank-size").value !== "" && size > 0) {
+    const litresInTank = size * ($("tank-unit").value === "gal" ? GALLON : 1);
+    const days = litresInTank / demand;
+    const pick = [...TANKS].reverse().find((d) => d <= days) ?? TANKS[0];
+    $("tank").value = String(pick);
+    $("tank-size-help").textContent = t.tankSizeHelp(litresInTank, days, pick);
+  } else $("tank-size-help").textContent = "";
   const tankDays = Number($("tank").value);
   const tank = tankDays * demand;
   const month = Number($("season").value);
@@ -116,6 +128,7 @@ async function update() {
   $("result").classList.toggle("warn", machines === null);
   let headline;
   if (machines === null) {
+    $("range-note").hidden = true;
     headline = t.tooSmall(place[lang]);
     $("headline").textContent = headline;
     $("compare").textContent = t.tooSmallText;
@@ -128,6 +141,8 @@ async function update() {
     } else if (machines === brochure) $("compare").textContent = t.compareGood;
     else $("compare").textContent = machines > brochure ? t.compareMargin : t.compareLess;
     if (low < machines) facts.push(t.factRange(low, machines));
+    $("range-note").hidden = !(low < machines);
+    $("range-note").textContent = t.rangeNote;
     facts.push(t.factTest(dates[0].getUTCFullYear(), dates.at(-1).getUTCFullYear(), month && t.months[month - 1], low < machines));
     const rate = dates.map((date) => place.kwh_per_litre[date.getUTCMonth()]);
     const peak = peakEnergy(one.map((v) => v * machines), rate, demand, OUTAGE, tank, starts);
@@ -290,6 +305,7 @@ async function start() {
   }
   applyLanguage();
   $("tank").value = "7";
+  $("tank").addEventListener("input", () => { $("tank-size").value = ""; }); // a chosen number of days replaces a typed size
   $("form").addEventListener("input", update);
   $("form").addEventListener("submit", (event) => event.preventDefault());
   $("lang").addEventListener("click", () => {

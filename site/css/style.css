@@ -145,3 +145,7 @@ a { color: var(--accent); }
   .bar button, .actions, .skip, form details { display: none; }
   body { background: #fff; }
 }
+
+.tank-size { display: grid; gap: .35rem; margin-top: .5rem; }
+.tank-size-row { display: grid; grid-template-columns: 1fr auto; gap: .5rem; }
+.range-note { margin: .25rem 0 0; font-size: .95rem; color: var(--ink-2); }
