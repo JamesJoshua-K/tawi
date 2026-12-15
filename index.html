@@ -37,6 +37,14 @@
           <label for="tank" data-i18n="tank"></label>
           <select id="tank" aria-describedby="tank-help"></select>
           <p class="help" id="tank-help"></p>
+          <div class="tank-size">
+            <label for="tank-size" data-i18n="tankSize"></label>
+            <div class="tank-size-row">
+              <input id="tank-size" type="number" inputmode="decimal" min="0" step="any" aria-describedby="tank-size-help">
+              <select id="tank-unit"></select>
+            </div>
+            <p class="help" id="tank-size-help"></p>
+          </div>
         </div>
         <div class="field">
           <label for="season" data-i18n="season"></label>
@@ -64,6 +72,7 @@
         <div id="result" hidden>
           <h2 id="headline"></h2>
           <p id="compare" class="compare"></p>
+          <p id="range-note" class="range-note" hidden></p>
           <div id="tanks" class="tanks" aria-live="off" hidden>
             <div class="tanks-row">
               <div class="tank" id="tank-brochure"><p class="tank-name"></p><div class="glass"><div class="water"></div><span class="tank-dry" data-i18n="empty"></span></div><p class="tank-litres"></p></div>
