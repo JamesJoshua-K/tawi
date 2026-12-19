@@ -149,3 +149,31 @@ a { color: var(--accent); }
 .tank-size { display: grid; gap: .35rem; margin-top: .5rem; }
 .tank-size-row { display: grid; grid-template-columns: 1fr auto; gap: .5rem; }
 .range-note { margin: .25rem 0 0; font-size: .95rem; color: var(--ink-2); }
+
+/* Refresh, 19 Dec 2026: deeper hero, softer cards, sticky header, calmer type. CSS only. */
+:root { --radius: 16px; --shadow: 0 1px 2px rgb(13 40 80 / .06), 0 8px 24px rgb(13 40 80 / .07); }
+@media (prefers-color-scheme: dark) { :root { --shadow: 0 1px 2px rgb(0 0 0 / .3), 0 8px 24px rgb(0 0 0 / .35); } }
+body { background: radial-gradient(1200px 500px at 85% -10%, color-mix(in srgb, var(--tawi) 14%, transparent), transparent 70%), var(--page); background-attachment: fixed; -webkit-font-smoothing: antialiased; }
+header.bar { position: sticky; top: 0; z-index: 5; background: var(--page); box-shadow: 0 0 0 100vmax var(--page), 0 1px 0 100vmax color-mix(in srgb, var(--line) 70%, transparent); clip-path: inset(0 -100vmax -1px); }
+.brand { letter-spacing: -.01em; }
+h1 { font-weight: 700; letter-spacing: -.025em; font-size: clamp(2rem, 5vw, 3rem); }
+h2 { font-weight: 650; letter-spacing: -.01em; font-size: 1.35rem; }
+[dir="rtl"] h1, [dir="rtl"] h2 { letter-spacing: 0; }
+.panel, .tanks, .chart { border-color: color-mix(in srgb, var(--line) 75%, transparent); box-shadow: var(--shadow); }
+.panel { padding: 1.5rem; }
+input, select { border-color: var(--line); background: color-mix(in srgb, var(--page) 55%, var(--surface)); transition: border-color .2s, box-shadow .2s; }
+input:hover, select:hover { border-color: var(--axis); }
+input:focus-visible, select:focus-visible { outline: none; border-color: var(--tawi); box-shadow: 0 0 0 4px color-mix(in srgb, var(--tawi) 22%, transparent); }
+button { border-radius: 999px; padding-inline: 1.3rem; transition: transform .15s cubic-bezier(.16,1,.3,1), background-color .2s, box-shadow .2s; box-shadow: 0 1px 2px rgb(13 40 80 / .12); }
+button:hover { background: color-mix(in srgb, var(--accent) 88%, var(--ink)); }
+button.quiet { box-shadow: none; }
+button.quiet:hover { background: color-mix(in srgb, var(--accent) 10%, transparent); }
+button:active { transform: scale(.98); }
+#headline { background: linear-gradient(135deg, var(--hero) 0%, color-mix(in srgb, var(--hero) 70%, #0a2a5c) 100%); padding: 1.6rem 1.75rem 1.75rem; box-shadow: 0 12px 32px color-mix(in srgb, var(--hero) 30%, transparent); }
+.warn #headline { background: var(--bad); box-shadow: none; }
+.number { letter-spacing: -.035em; }
+.glass { border-radius: 14px; border-width: 1.5px; }
+.water { background: linear-gradient(180deg, #6cc0f7 0%, #2a83e0 55%, #1a62bd 100%); }
+th { font-size: .85rem; font-weight: 600; color: var(--ink-2); }
+footer { border-top-color: color-mix(in srgb, var(--line) 70%, transparent); }
+@media (prefers-reduced-motion: reduce) { button, input, select { transition: none; } }
