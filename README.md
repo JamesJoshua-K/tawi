@@ -1,5 +1,7 @@
 # Tawi (طوي)
 
+> **Judges:** start with [JUDGES.md](JUDGES.md). Live tool: https://jamesjoshua-k.github.io/tawi/
+
 **In Liwa, a water-from-air machine makes about a third of its rated output. Tawi shows how many machines, or how large a tank, keeps a site supplied when the normal water stops.**
 
 Tatweer Hackathon Edition 2, Track 1: Environment. Idea: "Make backup water available when normal supply is at risk."
