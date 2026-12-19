@@ -225,3 +225,27 @@ details[open] summary::after { transform: rotate(90deg); }
   .tanks:hover, .chart:hover { transform: translateY(-2px); box-shadow: 0 2px 4px rgb(0 0 0 / .04), 0 12px 32px rgb(0 0 0 / .08); }
   .tanks, .chart { transition: transform .5s var(--spring), box-shadow .5s var(--spring); }
 }
+
+/* Living layer, 19 Dec 2026: drifting light, answer sweep, moving water. Off with reduced motion. */
+body::before { content: ""; position: fixed; inset: -20vmax; z-index: -1; pointer-events: none;
+  background: radial-gradient(35vmax 35vmax at 20% 15%, color-mix(in srgb, var(--tawi) 22%, transparent), transparent 70%),
+              radial-gradient(30vmax 30vmax at 85% 30%, color-mix(in srgb, #5ac8fa 20%, transparent), transparent 70%),
+              radial-gradient(28vmax 28vmax at 60% 90%, color-mix(in srgb, var(--hero) 14%, transparent), transparent 70%); }
+#headline { position: relative; overflow: hidden; isolation: isolate; }
+#headline::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: 0;
+  background: linear-gradient(110deg, transparent 30%, rgb(255 255 255 / .16) 48%, transparent 66%); transform: translateX(-100%); }
+.water { background-size: 100% 220%; }
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes drift { 0% { transform: translate3d(0,0,0) scale(1); } 50% { transform: translate3d(4vmax,-3vmax,0) scale(1.08); } 100% { transform: translate3d(-3vmax,2vmax,0) scale(1); } }
+  @keyframes sweep { 0% { transform: translateX(-100%); opacity: 1; } 60%, 100% { transform: translateX(100%); opacity: 1; } }
+  @keyframes flow { from { background-position: 50% 0%; } to { background-position: 50% 100%; } }
+  body::before { animation: drift 18s ease-in-out infinite alternate; }
+  #headline::after { animation: sweep 4.5s cubic-bezier(.32,.72,0,1) 1.2s infinite; }
+  .water { animation: flow 3.5s ease-in-out infinite alternate; }
+  button { transition: transform .45s var(--spring), box-shadow .3s, background-color .25s; }
+  button:hover { transform: translateY(-2px); box-shadow: 0 6px 18px color-mix(in srgb, var(--accent) 28%, transparent); }
+  button:active { transform: scale(.95); }
+  input, select { transition: background-color .25s, box-shadow .35s var(--spring), transform .35s var(--spring); }
+  input:focus-visible, select:focus-visible { transform: scale(1.015); }
+  .panel:hover { box-shadow: 0 2px 4px rgb(0 0 0 / .04), 0 12px 32px rgb(0 0 0 / .08); }
+}
