@@ -177,3 +177,51 @@ button:active { transform: scale(.98); }
 th { font-size: .85rem; font-weight: 600; color: var(--ink-2); }
 footer { border-top-color: color-mix(in srgb, var(--line) 70%, transparent); }
 @media (prefers-reduced-motion: reduce) { button, input, select { transition: none; } }
+
+/* Motion, 19 Dec 2026: rise on load, lift on hover. Off when the user asks for reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+  @keyframes pop { from { opacity: 0; transform: scale(.97); } to { opacity: 1; transform: none; } }
+  html { scroll-behavior: smooth; }
+  main > .intro > * { animation: rise .8s cubic-bezier(.16,1,.3,1) both; }
+  main > .intro > *:nth-child(2) { animation-delay: .08s; }
+  main > .intro > *:nth-child(3) { animation-delay: .16s; }
+  #headline { animation: pop .7s cubic-bezier(.16,1,.3,1) .4s both; }
+  .tanks, .chart, .panel { transition: transform .35s cubic-bezier(.16,1,.3,1), box-shadow .35s; }
+  .tanks:hover, .chart:hover { transform: translateY(-3px); box-shadow: 0 2px 4px rgb(13 40 80 / .08), 0 16px 40px rgb(13 40 80 / .12); }
+  details[open] > *:not(summary) { animation: rise .45s cubic-bezier(.16,1,.3,1) both; }
+  summary { transition: color .2s; }
+  summary:hover { color: var(--accent); }
+  tr { transition: background-color .25s; }
+  tbody tr:hover { background: color-mix(in srgb, var(--tawi) 7%, transparent); }
+  a { transition: color .2s; }
+}
+
+/* iOS-style layer, 19 Dec 2026: grouped background, borderless rounded cards, filled fields, frosted header. */
+:root { --page: #f2f2f7; --surface: #ffffff; --line: #e3e3e8; --radius: 20px; --fill: #f2f2f7; --spring: cubic-bezier(.32,.72,0,1); }
+@media (prefers-color-scheme: dark) { :root { --page: #0b0b0f; --surface: #1c1c1e; --line: #2c2c2e; --fill: #2c2c2e; } }
+body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", Rubik, system-ui, "Segoe UI", "Noto Sans Arabic", Tahoma, sans-serif; background: var(--page); letter-spacing: -.003em; }
+[dir="rtl"] body { font-family: Rubik, -apple-system, system-ui, "Noto Sans Arabic", Tahoma, sans-serif; }
+header.bar { background: var(--page); box-shadow: 0 0 0 100vmax var(--page), 0 1px 0 100vmax color-mix(in srgb, var(--line) 80%, transparent); }
+.panel, .tanks, .chart { border: 0; border-radius: var(--radius); box-shadow: 0 1px 1px rgb(0 0 0 / .03), 0 4px 18px rgb(0 0 0 / .05); }
+.panel { gap: 1.1rem; }
+input, select { border: 0; border-radius: 12px; background: var(--fill); min-height: 46px; }
+input:hover, select:hover { background: color-mix(in srgb, var(--fill) 85%, var(--ink)); }
+label { font-weight: 600; font-size: .95rem; }
+button { border: 0; font-weight: 600; transition: transform .4s var(--spring), background-color .25s, opacity .25s; }
+button.quiet { background: color-mix(in srgb, var(--accent) 11%, transparent); }
+button:active { transform: scale(.96); opacity: .85; }
+#headline { border-radius: var(--radius); }
+.glass { border-radius: 18px; border: 0; box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--axis) 70%, transparent); }
+.is-dry .glass { box-shadow: inset 0 0 0 2px var(--bad); }
+table { border-radius: 14px; overflow: hidden; }
+details summary { list-style: none; display: flex; justify-content: space-between; align-items: center; gap: .5rem; }
+details summary::-webkit-details-marker { display: none; }
+details summary::after { content: "›"; font-size: 1.4rem; line-height: 1; color: var(--ink-2); transition: transform .35s var(--spring); }
+details[open] summary::after { transform: rotate(90deg); }
+[dir="rtl"] details summary::after { content: "‹"; }
+[dir="rtl"] details[open] summary::after { transform: rotate(-90deg); }
+@media (prefers-reduced-motion: no-preference) {
+  .tanks:hover, .chart:hover { transform: translateY(-2px); box-shadow: 0 2px 4px rgb(0 0 0 / .04), 0 12px 32px rgb(0 0 0 / .08); }
+  .tanks, .chart { transition: transform .5s var(--spring), box-shadow .5s var(--spring); }
+}
