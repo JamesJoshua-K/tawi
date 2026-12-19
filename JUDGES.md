@@ -11,7 +11,7 @@
 1. Open the live tool on a phone or a laptop.
 2. Keep the defaults: Liwa (Mezaira'a), 50 people, a 7-day tank.
 3. Read the answer: "6 to 9 machines, not 1". The line below explains why there are two numbers.
-4. Press "Play the outage". Two tanks drain day by day in the hardest outage, which starts on 19 February 2010. The tank of the plan from the rated output runs dry on day 8. The Tawi tank does not.
+4. The outage plays by itself. Press "Pause" or move the day slider. Two tanks drain day by day in the hardest outage, which starts on 19 February 2010. The tank of the plan from the rated output runs dry on day 8. The Tawi tank does not.
 5. Change the town to Al Mirfa on the coast. The answer falls to 3, because coastal air is more humid.
 6. Type your own tank size in litres or UK gallons. Tawi picks the matching number of days.
 7. Press "العربية". The whole tool works in Arabic, right to left.
