@@ -103,7 +103,7 @@ What already exists, and what Tawi adds, is in [docs/EXISTING.md](docs/EXISTING.
 | 2 real user tests on 15 December 2026 (below) | The testers were Abu Dhabi residents, not managers of a remote site. |
 | The 2 changes that we made after the tests (commit `aff0d4f`) | No partner. No buyer has used the answer yet. |
 | | A native Arabic speaker has not checked the Arabic text. |
-| | The video and the deck were made on 14 December. They use our older headline, "The brochure says 1 machine. Liwa needs 6 to 9." The tool and this file use the newer wording. |
+| | The video was made on 14 December. It uses our older headline, "The brochure says 1 machine. Liwa needs 6 to 9." The tool, the deck and this file use the newer wording. |
 
 ## User tests
 
